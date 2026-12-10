@@ -4,8 +4,8 @@
   "parentVersionCode": 3,
   "apkUrl": "https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/System-Health.apk",
   "parentApkUrl": "https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/KavachNest-Parent.apk",
-  "sha256": "f938a8e050cc883ec751b97900ff5ecb6eaa191ea24a2ed8a0876d5b7a714504",
-  "parentSha256": "41bf01ad1e45ea403309d1f71c5a2da5493a5693ea9bdc173e3d6772678f41f5",
+  "sha256": "cc36f06712e7ef0348d721a9f5a64412ec5017a14f0073e3810b90ec5bf7f222",
+  "parentSha256": "aa8ce477682a94c2601ff151072f9b74a8cf420129eb143444066ec0e8c86fd2",
   "qrSignatureChecksum": "mMi4TcIQI8nOjNxOi-vYB27nnTANfl4TJKLAMF3a_LY",
-  "updatedAt": "2026-12-10T10:00:43Z"
+  "updatedAt": "2026-12-10T11:12:55Z"
 }
