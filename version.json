@@ -1,16 +1,1 @@
-{
-  "version": "2.2.6",
-  "versionName": "2.2.6",
-  "versionCode": 26,
-  "parentVersion": "2.2.6",
-  "childVersion": "2.2.6",
-  "parentVersionCode": 26,
-  "apkUrl": "https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/System-Health.apk",
-  "parentApkUrl": "https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/KavachNest-Parent.apk",
-  "apkSize": "8.4 MB",
-  "parentApkSize": "6.8 MB",
-  "sha256": "b17343b0a8ca40bffd31c5089aa7cc85988b3a514bf160a7f9352669153eb6d5",
-  "parentSha256": "eb85d9cc950f302c3bd613e4ac7c45615db1093b8ef10dcb879bbf97cf10e8bc",
-  "qrSignatureChecksum": "mMi4TcIQI8nOjNxOi-vYB27nnTANfl4TJKLAMF3a_LY",
-  "updatedAt": "2026-12-11T18:30:00Z"
-}
+{"version":"2.2.6","versionName":"2.2.6","versionCode":26,"parentVersion":"2.2.6","childVersion":"2.2.6","parentVersionCode":26,"apkUrl":"https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/System-Health.apk","parentApkUrl":"https://raw.githubusercontent.com/gs-shekhawat/KavachNest-Releases/main/KavachNest-Parent.apk","apkSize":"8.4 MB","parentApkSize":"6.8 MB","sha256":"30c36de5a122a804e40a746cb5c2423a27da9b163ba9ec6cd73c921e4f89e4a0","parentSha256":"daf4eea8d1ee576b68d7358bb0907585e3657c5d9dcc1c7ee019a776ffbdaa23","qrSignatureChecksum":"mMi4TcIQI8nOjNxOi-vYB27nnTANfl4TJKLAMF3a_LY","updatedAt":"2026-12-11T18:39:17Z"}
